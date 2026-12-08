@@ -1,0 +1,30 @@
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Dataset and training outputs
+dataset/
+runs/
+*.zip
+audit.csv
+
+# Backup files
+*_backup.*
+*.bak
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Model weights pending license review
+*.pt
+
+# IDE and system files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
